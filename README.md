@@ -4,7 +4,7 @@ This project sistematizes donor, events and bonus data and provides a set of SQL
 
 ## Dashboard
 Interactive dashboard:  
-[Ссылка на дашборд](https://datalens.ru/xdx8utrivzq0i?_theme=dark)
+[Ссылка на дашборд](https://datalens.yandex/xdx8utrivzq0i)
 
 ## Contents
 - `sql/` — SQL queries used for metrics and monthly activity analysis.
